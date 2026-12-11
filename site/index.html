@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Borneo</title>
+<meta name="description" content="Meet five animals of Borneo's forests across dawn, day and dusk, and see where each one lives.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232f5a3c'/%3E%3Cpath d='M9 22c0-6 3-11 8-13 2 4 6 5 6 9 0 3-3 5-6 5-4 0-8 0-8-1z' fill='%23f3ead2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body data-time="day">
+<div id="map" role="application" aria-label="Map of Borneo"></div>
+<header class="top">
+  <h1 class="mark" id="mark">Borneo</h1>
+  <div class="seg" role="group" aria-label="Time of day">
+    <button type="button" data-t="dawn" aria-pressed="false">Dawn</button>
+    <button type="button" data-t="day" aria-pressed="true">Day</button>
+    <button type="button" data-t="dusk" aria-pressed="false">Dusk</button>
+  </div>
+</header>
+<p id="maperr" class="maperr" role="status" hidden>The map tiles did not load. The cards below still work.</p>
+<main class="sheet" id="sheet"></main>
+<p id="status" class="sr" role="status" aria-live="polite"></p>
+<footer class="credits"><span>&copy;</span><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a><a href="https://openmaptiles.org/" target="_blank" rel="noopener noreferrer">OpenMapTiles</a><a href="https://openfreemap.org/" target="_blank" rel="noopener noreferrer">OpenFreeMap</a></footer>
+<script src="vendor/maplibre-gl.js"></script>
+<script src="data.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
